@@ -1,4 +1,4 @@
-### Welcome to the yilmazdozlu.github.io wiki!
+**### Welcome to the yilmazdozlu.github.io wiki!**
 
 Clown:
     "Welcome sir, a welcome madam, welcome my trans sister, welcome my girl brother, welcome my gay uncle, welcome my asexual cousin. Hello everyone!
@@ -33,5 +33,5 @@ Elton John never looks down.
 Women are scary. Mind yourself. You do not lose anything if you do not have sex tonight. Do something else. There is tomorrow. There is the day later. And, then the other day. Money will come money will go. 
 
 To think about sucking? 
-
-No, never. Be alert. Time is against us. For that reason try to leave your life to its utmost. Be life, be future. From now imagine ten years later. Imagine yourself in the biggest spaceship ever going into adventures. It is complicated, I know. But you know what it means to go into the depths of the universe: Sex! That is what a human being wants: to have sex.
+**Remember**
+Never. NO Be alert. Time is against us. For that reason try to leave your life to its utmost. Be life, be future. From now imagine ten years later. Imagine yourself in the biggest spaceship ever going on adventures. It is complicated, I know. But you know what it means to go into the depths of the universe: Sex! That is what a human being wants: to have sex.
